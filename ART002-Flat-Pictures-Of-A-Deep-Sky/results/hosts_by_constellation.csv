@@ -1,0 +1,89 @@
+con,con_name,hosts
+Cyg,Cygnus,1109
+Lyr,Lyra,685
+Sgr,Sagittarius,169
+Dra,Draco,158
+Vir,Virgo,148
+Cnc,Cancer,98
+Sco,Scorpius,85
+Aqr,Aquarius,79
+Tau,Taurus,63
+Leo,Leo,60
+Cet,Cetus,60
+Psc,Pisces,58
+Oph,Ophiucus,57
+Cen,Centaurus,56
+Eri,Eridanus,51
+Hya,Hydra,49
+UMa,Ursa Major,44
+Her,Hercules,36
+Peg,Pegasus,30
+And,Andromeda,29
+Lib,Libra,28
+Boo,Boötes,26
+Mon,Monoceros,26
+Car,Carina,25
+Phe,Phoenix,25
+Cas,Cassiopeia,24
+Pup,Puppis,24
+Ser,Serpens,23
+Aql,Aquila,22
+Cep,Cepheus,22
+Gem,Gemini,21
+Cam,Camelopardalis,21
+Sex,Sextans,20
+Tuc,Tucana,20
+Lep,Lepus,19
+Vel,Vela,19
+CMa,Canis Major,19
+Ori,Orion,19
+Per,Perseus,18
+Com,Coma Berenices,18
+Scl,Sculptor,18
+Ari,Aries,17
+Cap,Capricornus,16
+Aur,Auriga,16
+Pav,Pavo,15
+Crt,Crater,15
+For,Fornax,15
+Hyi,Hydrus,14
+Gru,Grus,14
+Oct,Octans,13
+Pic,Pictor,13
+Vol,Volans,12
+Mic,Microscopium,12
+Ret,Reticulum,12
+Lup,Lupus,11
+Tel,Telescopium,11
+Cae,Caelum,10
+Hor,Horologium,10
+UMi,Ursa Minor,10
+Dor,Dorado,10
+Ind,Indus,10
+Vul,Vulpecula,10
+Col,Columba,10
+Mus,Musca,9
+PsA,Pisces Austrinus,8
+Ant,Antlia,8
+Cha,Chamaleon,8
+CrB,Corona Borealis,8
+Ara,Ara,8
+Crv,Corvus,7
+CVn,Canes Venatici,7
+CMi,Canis Minor,7
+Equ,Equuleus,7
+Men,Mensa,7
+LMi,Leo Minor,7
+Lyn,Lynx,7
+Pyx,Pyxis,6
+Del,Delphinus,6
+Lac,Lacerta,6
+Aps,Apus,5
+Nor,Norma,5
+Sge,Sagitta,4
+Cir,Circinus,3
+CrA,Corona Australis,3
+Cru,Crux ,3
+Sct,Scutum,3
+Tri,Triangulum,3
+TrA,Triangulum Australe,1

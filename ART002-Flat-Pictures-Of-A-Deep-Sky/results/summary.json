@@ -1,0 +1,143 @@
+{
+  "data_sha256": {
+    "open_exoplanet_catalogue.csv": "0a27f7bbac5e66234ee5687fe672b4d127de240768a2f569317426c9d367204b",
+    "hygdata_v41.csv": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+  },
+  "astropy_version": "8.0.3",
+  "stars_with_distance": 109400,
+  "depth_constellations_analysed": 82,
+  "depth_median_ratio": 18.7,
+  "depth_share_ratio_ge_3_pct": 98.8,
+  "depth_share_ratio_ge_10_pct": 75.6,
+  "depth_widest": [
+    {
+      "con": "CMa",
+      "n": 22,
+      "nearest_ly": 9,
+      "farthest_ly": 2992,
+      "ratio": 348
+    },
+    {
+      "con": "Cen",
+      "n": 25,
+      "nearest_ly": 4,
+      "farthest_ly": 1269,
+      "ratio": 294
+    },
+    {
+      "con": "Aql",
+      "n": 25,
+      "nearest_ly": 17,
+      "farthest_ly": 2836,
+      "ratio": 170
+    }
+  ],
+  "brightest_is_nearest_pct": 23.2,
+  "orion_lettered_bright_stars": [
+    {
+      "star": "Bellatrix",
+      "dist_ly": 252,
+      "mag": 1.64
+    },
+    {
+      "star": "Betelgeuse",
+      "dist_ly": 498,
+      "mag": 0.45
+    },
+    {
+      "star": "Saiph",
+      "dist_ly": 647,
+      "mag": 2.07
+    },
+    {
+      "star": "Mintaka",
+      "dist_ly": 692,
+      "mag": 2.25
+    },
+    {
+      "star": "Alnitak",
+      "dist_ly": 736,
+      "mag": 1.74
+    },
+    {
+      "star": "Rigel",
+      "dist_ly": 863,
+      "mag": 0.18
+    },
+    {
+      "star": "Alnilam",
+      "dist_ly": 1977,
+      "mag": 1.69
+    },
+    {
+      "star": "Hatysa",
+      "dist_ly": 2330,
+      "mag": 2.75
+    }
+  ],
+  "naked_eye_with_distance": 4965,
+  "naked_eye_median_ly": 347,
+  "naked_eye_within_57ly_pct": 3.3,
+  "naked_eye_farther_than": {
+    "after 1900": 86.6,
+    "before Columbus sailed (1492)": 27.4,
+    "before the year 1": 1.7
+  },
+  "naked_eye_oldest_light_ly": 3167,
+  "hosts_total": 4003,
+  "constellations_with_hosts": 88,
+  "top_constellations_by_hosts": [
+    {
+      "con": "Cyg",
+      "name": "Cygnus",
+      "hosts": 1109
+    },
+    {
+      "con": "Lyr",
+      "name": "Lyra",
+      "hosts": 685
+    },
+    {
+      "con": "Sgr",
+      "name": "Sagittarius",
+      "hosts": 169
+    },
+    {
+      "con": "Dra",
+      "name": "Draco",
+      "hosts": 158
+    },
+    {
+      "con": "Vir",
+      "name": "Virgo",
+      "hosts": 148
+    },
+    {
+      "con": "Cnc",
+      "name": "Cancer",
+      "hosts": 98
+    },
+    {
+      "con": "Sco",
+      "name": "Scorpius",
+      "hosts": 85
+    },
+    {
+      "con": "Aqr",
+      "name": "Aquarius",
+      "hosts": 79
+    },
+    {
+      "con": "Tau",
+      "name": "Taurus",
+      "hosts": 63
+    },
+    {
+      "con": "Leo",
+      "name": "Leo",
+      "hosts": 60
+    }
+  ],
+  "top3_share_pct": 49.0,
+  "top1_share_pct": 27.7
+}
