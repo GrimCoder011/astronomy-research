@@ -8,7 +8,7 @@
 
 *Every number in our articles has a script, a dataset and a date behind it. Come and check.*
 
-**[Read the articles on website! Coming Soon...](https://YOUR-SITE)** · **[Browse the code](https://github.com/Stardust-and-Space/astronomy-research/)** · **[Pitch an idea](https://github.com/Stardust-and-Space/astronomy-research/issues/new/choose)**
+**[Visit Website!](https://ssoa.vercel.app)** · **[Browse the code](https://github.com/Stardust-and-Space/astronomy-research/)** · **[Pitch an idea](https://github.com/Stardust-and-Space/astronomy-research/issues/new/choose)**
 
 </div>
 
