@@ -1,0 +1,63 @@
+{
+  "data_sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+  "naked_eye_stars_with_motion": 5070,
+  "dropped_sentinel_values": 0,
+  "median_pm_mas_per_yr": 41.5,
+  "median_shift_deg_in_100k_years": 1.15,
+  "share_shift_over_moon_width_pct": 74.7,
+  "share_shift_over_1deg_pct": 54.8,
+  "share_shift_over_5deg_pct": 10.6,
+  "fastest_five": [
+    {
+      "star": "61 Cyg",
+      "pm_arcsec_per_yr": 5.28,
+      "years_to_move_one_moon_width": 350
+    },
+    {
+      "star": "Eps Ind",
+      "pm_arcsec_per_yr": 4.7,
+      "years_to_move_one_moon_width": 400
+    },
+    {
+      "star": "Keid",
+      "pm_arcsec_per_yr": 4.09,
+      "years_to_move_one_moon_width": 460
+    },
+    {
+      "star": "Mu Cas",
+      "pm_arcsec_per_yr": 3.78,
+      "years_to_move_one_moon_width": 500
+    },
+    {
+      "star": "Rigil Kentaurus",
+      "pm_arcsec_per_yr": 3.71,
+      "years_to_move_one_moon_width": 500
+    }
+  ],
+  "dipper_comoving_stars": [
+    "Merak",
+    "Phecda",
+    "Megrez",
+    "Alioth",
+    "Mizar"
+  ],
+  "dipper_comoving_mean_pmra_mas": 105.2,
+  "dipper_dubhe_pmra_mas": -136.5,
+  "dipper_alkaid_pmra_mas": -121.2,
+  "dubhe_to_alkaid_deg": {
+    "minus": 24.3,
+    "now": 25.7,
+    "plus": 27.2
+  },
+  "dubhe_to_merak_deg": {
+    "minus": 9.7,
+    "now": 5.4,
+    "plus": 6.9
+  },
+  "pointer_line_bearing_deg_east_of_north": {
+    "minus": 41.6,
+    "now": 2.6,
+    "plus": -60.0
+  },
+  "dipper_note": "straight line drift, radial motion and perspective ignored"
+}
