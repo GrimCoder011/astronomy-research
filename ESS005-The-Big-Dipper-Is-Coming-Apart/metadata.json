@@ -1,0 +1,18 @@
+{
+  "id": "ESS005",
+  "title": "The Big Dipper Is Coming Apart",
+  "slug": "ESS005-The-Big-Dipper-Is-Coming-Apart",
+  "type": "essay",
+  "status": "published",
+  "version": "1.0",
+  "date": "2026-12-29",
+  "author": "Ali Ahmad Khan",
+  "description": "Five of the Big Dipper's seven stars move together, and two go the other way. What 100,000 years does to the shape, and how fast the whole sky drifts.",
+  "keywords": ["Big Dipper", "proper motion", "Ursa Major", "star drift", "Dubhe", "Alkaid", "HYG database"],
+  "data": {"source": "HYG star database v4.1", "license": "CC BY-SA 4.0", "accessed": "2026-12-23", "sha256_file": "data/hygdata_v41.sha256"},
+  "pdf": "ESS005-The-Big-Dipper-Is-Coming-Apart.pdf",
+  "figures": ["fig1_big_dipper.png", "fig2_drift_distribution.png", "fig1_big_dipper_light.png", "fig2_drift_distribution_light.png"],
+  "results": ["results/summary.json", "results/big_dipper_stars.csv"],
+  "license": {"code": "MIT", "figures_and_results": "CC BY-SA 4.0"},
+  "url": "https://ssoa.vercel.app/assets/ESS005.pdf"
+}
